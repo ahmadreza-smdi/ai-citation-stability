@@ -8,6 +8,8 @@ In this example, **two links were the same**. A third address appeared in both s
 
 Across 24 business questions asked twice, **11 pairs** contained at least one address that appeared in both search logs and only one answer. A missing citation by itself tells you very little about what search returned.
 
+**Did the assistant repeat the search?** In 21 of 24 pairs, no exact search string was repeated. Fourteen of those pairs still shared a citation. All four pairs with identical citation sets involved document comparison. [See both examples and the topic breakdown](SEARCH.md).
+
 [Download the study and offline tool](https://github.com/ahmadreza-smdi/ai-citation-stability/archive/refs/heads/main.zip) · [View all 24 topics](questions.csv) · [Inspect the counts](results.csv)
 
 ## Check a pair of answers
@@ -70,6 +72,6 @@ python3 -m unittest
 
 ### Suggested citation
 
-Samadi, Ahmadreza (2026). *Do AI answers cite the same links twice?* Version 1.0. [Study and coded data](https://github.com/ahmadreza-smdi/ai-citation-stability).
+Samadi, Ahmadreza (2026). *Do AI answers cite the same links twice?* Version 1.1. [Study and coded data](https://github.com/ahmadreza-smdi/ai-citation-stability).
 
 [More business AI research by Ahmadreza Samadi](https://a-samadi.com/studies/business-ai/)
