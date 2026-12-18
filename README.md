@@ -1,6 +1,6 @@
 # Do AI answers cite the same links twice?
 
-[Ahmadreza Samadi](https://a-samadi.com/about.html) · 18 December 2026 · [فارسی](README.fa.md) · [Methods and limits](METHODS.md)
+[Ahmadreza Samadi](https://a-samadi.com/about.html) · 18 December 2026 · [فارسی](README.fa.md) · [العربية](README.ar.md) · [Methods and limits](METHODS.md)
 
 A team asks an AI assistant which permissions an agent needs. Both answers cite three links. Has the team seen the same evidence twice?
 
@@ -16,7 +16,7 @@ Across 24 business questions asked twice, **11 pairs** contained at least one ad
 
 Extract the download and open **compare.html** in a browser. Select **Compare your links** and try the example. To use your own answers, clear the fields and paste one public link per line. If you saved both search logs, you can compare those too. Without them the tool leaves the search comparison unknown.
 
-The file works offline in English and Persian. It never opens the links. Your comparison uses the exact text of each address. The tool ignores repeated lines within each list. Please leave out private links.
+The file works offline in English, Persian and Arabic. Arabic is a reading option. The sample covers English and Persian questions only. It never opens the links. Your comparison uses the exact text of each address. The tool ignores repeated lines within each list. Please leave out private links.
 
 ## What changed in this sample?
 
@@ -72,6 +72,6 @@ python3 -m unittest
 
 ### Suggested citation
 
-Samadi, Ahmadreza (2026). *Do AI answers cite the same links twice?* Version 1.1. [Study and coded data](https://github.com/ahmadreza-smdi/ai-citation-stability).
+Samadi, Ahmadreza (2026). *Do AI answers cite the same links twice?* Version 1.2. [Study and coded data](https://github.com/ahmadreza-smdi/ai-citation-stability).
 
 [More business AI research by Ahmadreza Samadi](https://a-samadi.com/studies/business-ai/)
