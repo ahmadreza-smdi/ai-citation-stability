@@ -1,0 +1,75 @@
+# Do AI answers cite the same links twice?
+
+[Ahmadreza Samadi](https://a-samadi.com/about.html) · 18 December 2026 · [فارسی](README.fa.md) · [Methods and limits](METHODS.md)
+
+A team asks an AI assistant which permissions an agent needs. Both answers cite three links. Has the team seen the same evidence twice?
+
+In this example, **two links were the same**. A third address appeared in both searches but only the second answer cited it. You can see that change in [question 7](#follow-one-question).
+
+Across 24 business questions asked twice, **11 pairs** contained at least one address that appeared in both search logs and only one answer. A missing citation by itself tells you very little about what search returned.
+
+[Download the study and offline tool](https://github.com/ahmadreza-smdi/ai-citation-stability/archive/refs/heads/main.zip) · [View all 24 topics](questions.csv) · [Inspect the counts](results.csv)
+
+## Check a pair of answers
+
+Extract the download and open **compare.html** in a browser. Select **Compare your links** and try the example. To use your own answers, clear the fields and paste one public link per line. If you saved both search logs, you can compare those too. Without them the tool leaves the search comparison unknown.
+
+The file works offline in English and Persian. It never opens the links. Your comparison uses the exact text of each address. The tool ignores repeated lines within each list. Please leave out private links.
+
+## What changed in this sample?
+
+One search-enabled assistant answered 12 English and 12 Persian questions twice on 17 December. The paired replies finished about seven to eight minutes apart. Each pair used the same prompt.
+
+| Exact links in the two answers | Question pairs |
+| --- | ---: |
+| No links in common | 7 |
+| Some links in common | 13 |
+| Same set of links | 4 |
+
+Six of the seven pairs with no shared citation still had at least one search result in common. Ignoring the query, fragment and trailing slashes and comparing by standardized host and path left the same seven pairs without a shared citation. Comparing only hosts reduced that count to four.
+
+The two answers together cited 107 distinct addresses **when counted separately within each question**. Both answers cited 23 of those. Only one answer cited each of the other 84.
+
+| Where did those 84 addresses appear in the search logs? | Addresses counted within each question |
+| --- | ---: |
+| Only in the search for the answer that cited it | 64 |
+| In both searches | 14 |
+| Only in the opposite search | 0 |
+| In neither recorded search | 6 |
+
+The 14 cases occurred across 11 questions. The six unmatched addresses remain unexplained. Different addresses can lead to the same material. The study did not check whether the claims changed, whether an answer was correct or why the assistant chose a source.
+
+## Follow one question
+
+For the question about agent permissions, ten exact URLs appeared in both sets of search results. The answers cited four distinct URLs between them. These codes refer only to this question.
+
+| Code | Search A | Answer A | Search B | Answer B |
+| --- | --- | --- | --- | --- |
+| E01 | Yes | Yes | Yes | Yes |
+| E02 | Yes | Yes | Yes | Yes |
+| E03 | Yes | Yes | No | No |
+| E12 | Yes | No | Yes | Yes |
+
+E03 disappeared from the recorded results in the second run. E12 was in both result lists. Only the second answer cited it. In each answer E02 appeared twice, so counting link occurrences would obscure the comparison.
+
+For a decision about permissions, pick one proposed action, such as sending a message. Save the exact supporting passage and check who can authorize the action. If a different source turns up tomorrow, compare what each passage permits.
+
+## Reproduce the counts
+
+The public files use pair-specific codes in place of URLs. The method is exploratory and covers one experimental search configuration. AI assisted with the analysis, writing, translation and checks. There has been no independent human review. The [methods](METHODS.md) explain the selection, validation and limits of the coded data.
+
+From the extracted directory with Python 3.10 or newer, run these commands. The scripts use only the standard library and run offline.
+
+```sh
+python3 score.py
+python3 score.py --pairs
+python3 -m unittest
+```
+
+[Observations](observations.csv) · [Scorer](score.py) · [Tests](test_score.py) · [Offline tool source](compare.html) · [Citation metadata](CITATION.cff)
+
+### Suggested citation
+
+Samadi, Ahmadreza (2026). *Do AI answers cite the same links twice?* Version 1.0. [Study and coded data](https://github.com/ahmadreza-smdi/ai-citation-stability).
+
+[More business AI research by Ahmadreza Samadi](https://a-samadi.com/studies/business-ai/)
