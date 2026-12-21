@@ -10,6 +10,8 @@
 
 [تنزيل الدراسة والأداة](https://github.com/ahmadreza-smdi/ai-citation-stability/archive/refs/heads/main.zip) · [البيانات المرمّزة](observations.csv) · [نتائج المقارنة](results.csv)
 
+**هل تعتمد هذا الرقم؟** يذكر تقريران أن زمن رد المورّد عشر دقائق. [قارن السجلات التي استند إليها التقريران](source-check/ar.md) أو [نزّل التمرين دون اتصال](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html).
+
 ## جرّب المقارنة على جهازك
 
 ١. فك ضغط الملف وافتح **compare.html** في متصفحك، ثم اختر «العربية».

@@ -12,6 +12,8 @@ Across 24 business questions asked twice, **11 pairs** contained at least one ad
 
 [Download the study and offline tool](https://github.com/ahmadreza-smdi/ai-citation-stability/archive/refs/heads/main.zip) · [View all 24 topics](questions.csv) · [Inspect the counts](results.csv)
 
+**Would you quote the number?** Two reports put a supplier’s response time at ten minutes. [Compare the records behind the reports](source-check/README.md) or [download the offline exercise](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html).
+
 ## Check a pair of answers
 
 Extract the download and open **compare.html** in a browser. Select **Compare your links** and try the example. To use your own answers, clear the fields and paste one public link per line. If you saved both search logs, you can compare those too. Without them the tool leaves the search comparison unknown.

@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-o+ptHt8vUNp3Aky9wuak+O2CKiInVB78pXxlmb0DqWQ='; style-src 'sha256-H3lSAnRulPB5KVlgDtr1cHbOz8aTcypEEEg2y1HWczY='; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="author" content="Ahmadreza Samadi"><meta name="referrer" content="no-referrer">
+<title>Two citations, one experiment? | Ahmadreza Samadi</title>
+<style>*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{color:#102f3a;background:#f4f9f8;font:17px/1.53 system-ui,sans-serif}
+html[dir=rtl]{font:18px/1.72 Tahoma,Arial,sans-serif}
+body{margin:0;background:radial-gradient(ellipse at 92% 0,#bbf3df,transparent 37rem),linear-gradient(#e0edff,transparent 40rem);overflow-wrap:anywhere}
+header,main,footer{width:min(100% - 2rem,66rem);margin-inline:auto}
+header,.languages,.line,.steps,.switch{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+header,.line,.steps{justify-content:space-between}
+header{padding-block:1rem;border-bottom:1px solid #abc8cb}
+header a{font-size:1.13rem;font-weight:760;text-decoration:none}
+a{color:#075755;text-underline-offset:.2rem}
+p,h1,h2,h3{margin:0}
+h1,h2,h3{line-height:1.25;text-wrap:balance}
+[dir=rtl] :is(h1,h2,h3){line-height:1.55}
+h1{font-size:clamp(2rem,4.2vw,3rem);margin-top:1.62rem}
+:lang(en) h1{letter-spacing:-.043em}
+h2,h3{font-size:1.33rem}
+p{margin-top:.65rem}
+.intro,article{max-width:45rem}
+.languages{font-size:.87rem}
+button,select{font:inherit;font-weight:620;font-size:.94rem;line-height:1.3;min-height:44px;background:white;color:#133b47;border:1px solid #527479;border-radius:.68rem;padding:.45rem .78rem;cursor:pointer;max-width:100%}
+button:enabled:hover,select:hover{background:#e2fbf2}
+button[aria-pressed=true],button[aria-pressed=true]:hover{background:#123d42;color:white}
+:focus-visible{outline:3px solid #a13279;outline-offset:3px}
+.switch{margin-block:1.12rem .77rem}
+section{display:grid;grid-template-columns:1.1fr 1fr;border-radius:1.38rem;background:white;box-shadow:0 .6rem 2.4rem #103e4320}
+.left,.right{min-width:0;padding:clamp(1.15rem,2.4vw,1.8rem)}
+.line{margin-bottom:1rem}
+#position,#score{font-variant-numeric:tabular-nums;font-weight:670;font-size:.88rem}
+#score{margin:0 0 .76rem;color:#bcf5dc}
+.right{background:#103d44;color:#f3fffd;border-radius:1.38rem;font-size:.94rem}
+.right h3{color:#cff4ff}
+.right :focus-visible{outline-color:#a1ffe6}
+table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:.94rem;line-height:1.42;margin-top:1.06rem}
+th,td{text-align:center;border-bottom:1px solid #caddd7;padding:.58rem .23rem}
+th:first-child{text-align:start;width:40%}
+thead{background:#def1f7}
+tbody th{font-weight:560}
+tbody td{font-weight:680}
+.mark{background:#ffefd2;color:#662e0a}
+#choices{display:grid;gap:.47rem;margin-block:1rem}
+#choices button{text-align:start;padding-inline:.93rem}
+#choices button:disabled{background:#d6e5e6;color:#285059;cursor:default}
+#choices button.chosen{background:#aaf3de;color:#073831;box-shadow:inset 0 0 0 2px #0f6860}
+#explanation,.result{background:#e1f4ff;color:#113e52;border-radius:.82rem;padding:.88rem 1rem;margin-top:1rem}
+#explanation p,.result p{margin-top:.28rem}
+#match{margin-top:.8rem;background:#baf3dd}
+.steps{padding-top:.95rem;margin-top:1rem;border-top:1px solid #628389}
+.steps button{border:1px solid #cfe8e2}
+.steps #prev{background:#103d44;color:white}
+#fields>div{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;gap:.78rem;padding-top:.82rem;margin-top:.82rem;border-top:1px solid #d5e0dc;font-size:.94rem}
+article{margin:2.5rem auto}
+footer{padding-block:1rem 2.1rem;border-top:1px solid #b1ccc8;color:#284c5b;font-size:.91rem}
+.sr{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:820px){section{grid-template-columns:1fr}.left,.right{padding:1.12rem}}
+@media(max-width:480px){html,html[dir=rtl]{font-size:16px}main,header,footer{width:calc(100% - 1.3rem)}header{gap:.7rem}.languages span{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}h1{margin-top:1rem}.left,.right{padding:.96rem}table{font-size:.89rem}#fields>div{grid-template-columns:1fr;gap:.48rem}.languages button{padding-inline:.6rem}.switch button{padding-inline:.59rem}th:first-child{width:38%}}
+@media print{body,html,.right{background:white;color:black}.languages,.switch,.steps,#match{display:none}.right *{color:black!important}section{display:block;box-shadow:none}}
+</style></head>
+<body>
+<header><a id="about" data-copy="1" href="https://a-samadi.com/about.html">Ahmadreza Samadi</a>
+<div class="languages" role="group" aria-labelledby="language"><span data-copy="64" id="language"></span>
+<button data-lang="en" lang="en">English</button><button data-lang="fa" lang="fa">فارسی</button><button data-lang="ar" lang="ar">العربية</button></div></header>
+<main>
+<h1 data-copy="0">Two citations, one experiment?</h1>
+<p class="intro" data-copy="3"></p>
+<noscript>Enable JavaScript to run the exercise offline. The methods and data are in the accompanying guide.</noscript>
+<div class="switch"><button id="practice-button" data-copy="4"></button><button id="check-button" data-copy="5"></button></div>
+<section id="practice" aria-labelledby="claim">
+<div class="left">
+<div class="line"><select id="case" autocomplete="off"></select><span id="position"></span></div>
+<h2 tabindex="-1" data-copy="10" id="claim"></h2>
+<table><caption class="sr" data-copy="66"></caption><thead><tr><th scope="col" data-copy="12"></th><th scope="col" data-copy="13"></th><th scope="col" data-copy="14"></th></tr></thead><tbody id="rows"></tbody></table>
+</div>
+<div class="right">
+<p id="score" dir="auto"></p>
+<h3 data-copy="29"></h3>
+<p data-copy="11"></p>
+<p data-copy="65"></p>
+<div id="choices"></div>
+<div id="explanation" tabindex="-1" hidden><b id="verdict"></b><p id="reason"></p></div>
+<button id="match" hidden></button>
+<p data-copy="69" id="complete" hidden></p>
+<div class="steps"><button id="prev" data-copy="35"></button><button id="next" data-copy="34"></button></div>
+</div>
+</section>
+<section id="check" aria-labelledby="own-title" hidden>
+<div class="left"><h2 id="own-title" data-copy="47"></h2>
+<p data-copy="48"></p><div id="fields"></div></div>
+<div class="right"><h3 data-copy="68"></h3><p data-copy="67"></p>
+<div role="status" aria-atomic="true" class="result"><b id="decision"></b><p id="why"></p></div></div>
+</section>
+<article><h2 data-copy="58"></h2><p data-copy="59"></p><p data-copy="60"></p><p><a id="more" data-copy="61" href="https://github.com/ahmadreza-smdi/ai-citation-stability"></a></p></article>
+</main><footer><p data-copy="62"></p></footer>
+<script>'use strict';
+const {locales, cases, links} = {"locales":{"en":["Two citations, one experiment?","Ahmadreza Samadi","Can you trust the second report?","A buyer asks for two independent measurements before quoting a supplier’s response time. Both reports say ten minutes. Should the buyer use that figure?","Practice","Check your sources","Practice case","of","Correct","Answered","Supplier A’s median time to first reply is ten minutes.","Two different links must support this exact claim. Both teams must be independent of the supplier and of each other, and each must use separate records. Equal IDs within a case mean the same thing. Different team IDs mean independent teams. Either website can host either report.","Field","Link 1","Link 2","Website","Supplier","What took ten minutes?","Statistic","Independent of supplier?","Research team","Customer records","First reply","Resolution","Median","Mean","Yes","No","Unknown","Do these two links meet the rule?","Meets the rule","Fails the rule","Need evidence","Check the matching case","Next case","Previous","Correct","Check again","Each report covers the claim. The teams and records are distinct, and both teams are independent of the supplier.","One report measures a different supplier. Check the heading right above the cited passage.","Time to resolve a request is different from time to first reply.","A mean alone cannot establish the median. Check the statistic next to the number.","The supplier funded one report. This buyer’s rule excludes it.","Both reports come from the same team, even if the underlying records differ.","Both teams used the same records. The second report adds analysis of the same experiment.","Confirm whether the supplier funded the second report.","Find out whether the second team reused the original records.","Review a claim of your own","Write down one exact claim and the two passages elsewhere. Use these questions to review them. Choose Unknown when the evidence is missing. This tool cannot read the sources or establish independence for you.","Do both passages concern the right supplier?","Do both use the same event, value, units and period as the claim?","Do both report the requested statistic?","Are both teams independent of the supplier?","Are the teams independent of each other?","Do they rely on separate underlying records?","A known mismatch settles this rule. Verify anything left unknown before using the reports for another purpose.","Check the unresolved items against the original reports.","Your entries satisfy all six conditions. Keep the two passages and the evidence for each decision.","Why count more than links?","One search assistant answered 24 business questions twice. Of the 48 replies, 44 contained at least two citation appearances, 42 had at least two distinct URLs and 36 had at least two distinct hosts. The records do not establish how many independent sources supported any claim.","For question 12, the first answer cited three addresses twice each. All three belonged to one host. The 16 practice cases are separate and fictional. No model was graded on them.","Data, rules and citation","AI-assisted work. No independent review. This page runs locally and stores no answers. External links need internet access.","Case","Language","A confirmed mismatch takes priority over an unknown. If nothing fails but a required fact is missing, choose Need evidence.","The two reports","The result updates as you make selections.","Review the results","You have answered all 16 cases. Revisit any case using the selector above."],"fa":["دو ارجاع به یک آزمایش؟","احمدرضا صمدی","آیا گزارش دوم شاهد مستقلی است؟","خریدار پیش از اعلام زمان پاسخ‌گویی یک شرکت به دو اندازه‌گیری مستقل نیاز دارد. هر دو گزارش می‌گویند ده دقیقه. آیا خریدار می‌تواند این عدد را نقل کند؟","تمرین","بررسی منابع خودتان","نمونهٔ تمرینی","از","درست","پاسخ‌ها","میانهٔ زمان اولین پاسخ شرکت A ده دقیقه است.","دو پیوند متفاوت باید همین ادعا را تأیید کنند. دو تیم باید از شرکت و از یکدیگر مستقل باشند و از داده‌های جداگانه استفاده کنند. در هر نمونه، شناسهٔ یکسان به یک مورد اشاره می‌کند. تیم‌های با شناسهٔ متفاوت از یکدیگر مستقل‌اند. هر وب‌سایت می‌تواند گزارش هر تیمی را منتشر کند.","مشخصات","پیوند اول","پیوند دوم","وب‌سایت","شرکت","چه چیزی ده دقیقه طول کشید؟","شاخص","مستقل از شرکت؟","تیم پژوهش","سوابق مشتریان","اولین پاسخ","حل مشکل","میانه","میانگین","بله","خیر","نامشخص","آیا این دو پیوند شرایط را دارند؟","شرایط را دارند","شرایط را ندارند","مدرک بیشتری لازم است","مقایسه با نمونهٔ جفت","نمونهٔ بعد","قبلی","درست است","دوباره بررسی کنید","هر دو گزارش به همین ادعا مربوط‌اند. تیم‌ها و داده‌ها متفاوت‌اند و هر دو تیم از شرکت مستقل‌اند.","یک گزارش به شرکت دیگری مربوط است. تیتر بالای متن مورد استناد را بررسی کنید.","زمان حل مشکل با زمان اولین پاسخ متفاوت است.","از میانگین نمی‌توان میانه را به دست آورد. شاخص کنار عدد را ببینید.","شرکت هزینهٔ یک گزارش را پرداخته است. طبق معیار این خریدار آن گزارش پذیرفته نیست.","هر دو گزارش را یک تیم نوشته است، هرچند داده‌های آن‌ها متفاوت‌اند.","هر دو تیم از سوابق یکسان استفاده کردند. گزارش دوم تحلیل دیگری از همان آزمایش است.","بررسی کنید آیا شرکت هزینهٔ گزارش دوم را پرداخته است.","ببینید تیم دوم از همان داده‌های تیم اول استفاده کرده است یا خیر.","یک ادعای واقعی را بررسی کنید","یک ادعای دقیق و دو متن مورد استناد را جداگانه یادداشت کنید. در نبود مدرک، گزینهٔ نامشخص را بزنید. این ابزار نمی‌تواند منابع را بخواند یا استقلال آن‌ها را برای شما ثابت کند.","آیا هر دو متن دربارهٔ شرکت مورد نظرند؟","آیا رویداد، مقدار، واحد و دورهٔ زمانی هر دو متن با ادعا مطابقت دارد؟","آیا هر دو گزارش همان شاخص مورد نظر را ارائه می‌کنند؟","آیا هر دو تیم از شرکت مستقل‌اند؟","آیا دو تیم از یکدیگر مستقل‌اند؟","آیا داده‌های پایهٔ دو تیم از هم جداست؟","یک مغایرت قطعی برای رد این معیار کافی است. پیش از استفادهٔ دیگر از گزارش‌ها، موارد نامشخص را بررسی کنید.","برای پاسخ به موارد نامشخص به گزارش‌های اصلی رجوع کنید.","طبق پاسخ‌های شما هر شش شرط برقرار است. هر دو متن و مدارک مربوط به تصمیم‌ها را نگه دارید.","چرا شمردن پیوندها کافی نیست؟","یک دستیار جست‌وجو به ۲۴ پرسش کسب‌وکار هر کدام دو بار پاسخ داد. از ۴۸ پاسخ، ۴۴ پاسخ دست‌کم دو بار ارجاع داده بودند. ۴۲ پاسخ حداقل دو نشانی متفاوت و ۳۶ پاسخ حداقل دو میزبان متفاوت داشتند. این اطلاعات تعداد منابع مستقل مؤید هر ادعا را مشخص نمی‌کند.","در پاسخ اول به پرسش ۱۲، دستیار به سه نشانی، هر کدام دو بار، ارجاع داد. هر سه نشانی متعلق به یک میزبان بودند. ۱۶ نمونهٔ تمرینی جداگانه و فرضی‌اند. عملکرد هیچ مدلی با آن‌ها ارزیابی نشده است.","داده‌ها، روش و شیوهٔ ارجاع","تهیه‌شده با کمک هوش مصنوعی و بدون بازبینی مستقل. محاسبات در همین صفحه انجام می‌شود و پاسخ‌ها ذخیره نمی‌شوند. پیوندهای بیرونی به اینترنت نیاز دارند.","نمونه","زبان","مغایرت قطعی بر اطلاعات نامشخص اولویت دارد. اگر مغایرتی پیدا نکردید اما مدرکی کم بود، گزینهٔ مدرک بیشتر را انتخاب کنید.","دو گزارش","نتیجه با تغییر گزینه‌ها به‌روز می‌شود.","بررسی نتایج","به هر ۱۶ نمونه پاسخ داده‌اید. با فهرست بالا می‌توانید هر کدام را دوباره ببینید."],"ar":["استشهادان بتجربة واحدة؟","أحمدرضا صمدي","هل يقدّم التقرير الثاني دليلًا مستقلًا؟","يريد مشترٍ قياسين مستقلين قبل أن ينقل رقمًا عن زمن استجابة مورّد. يذكر التقريران عشر دقائق. هل يعتمد المشتري هذا الرقم؟","تدرّب","راجع مصادرك","حالة تدريبية","من","الصحيحة","الإجابات","وسيط زمن الرد الأول لدى المورّد A هو عشر دقائق.","يجب أن يؤيّد رابطان مختلفان هذا الادعاء بالضبط. يشترط المشتري استقلال الفريقين عن المورّد وعن بعضهما واستخدام سجلات منفصلة. داخل كل حالة يشير المعرّف نفسه إلى الجهة أو السجلات نفسها. الفريقان ذوا المعرّفين المختلفين مستقلّان عن بعضهما. ويمكن لموقع واحد نشر تقارير الفريقين.","البند","الرابط الأول","الرابط الثاني","الموقع","المورّد","ما الذي استغرق عشر دقائق؟","المقياس","مستقل عن المورّد؟","فريق البحث","سجلات العملاء","الرد الأول","حل المشكلة","الوسيط","المتوسط","نعم","لا","غير معلوم","هل يستوفي الرابطان الشروط؟","يستوفيان الشروط","لا يستوفيان الشروط","نحتاج إلى دليل","قارن بالحالة المقابلة","الحالة التالية","السابقة","إجابة صحيحة","راجع الإجابة","يخصّ التقريران الادعاء نفسه. يختلف الفريقان والسجلات، والفريقان مستقلّان عن المورّد.","يتعلّق أحد التقريرين بمورّد آخر. راجع العنوان فوق الفقرة المستشهد بها.","زمن حلّ المشكلة يختلف عن زمن الرد الأول.","لا يثبت المتوسط قيمة الوسيط. راجع اسم المقياس بجوار الرقم.","موّل المورّد أحد التقريرين. وفقًا لشرط المشتري يُستبعد هذا التقرير.","أعدّ الفريق نفسه التقريرين وإن اختلفت السجلات المستخدمة.","استخدم الفريقان السجلات نفسها. يقدّم التقرير الثاني تحليلًا آخر للتجربة نفسها.","تحقّق مما إذا كان المورّد قد موّل التقرير الثاني.","تحقّق مما إذا كان الفريق الثاني قد أعاد استخدام سجلات الفريق الأول.","راجع ادعاءً يهمّك","دوّن ادعاءً محدّدًا والفقرتين المستشهد بهما في مكان منفصل. اختر «غير معلوم» عند غياب الدليل. لا تقرأ الأداة المصادر ولا تستطيع إثبات استقلالها بالنيابة عنك.","هل تتناول الفقرتان المورّد المقصود؟","هل تتطابق الواقعة والقيمة والوحدة والفترة مع الادعاء في الفقرتين؟","هل يذكر التقريران المقياس المطلوب؟","هل الفريقان مستقلّان عن المورّد؟","هل الفريقان مستقلّان عن بعضهما؟","هل يستند كلّ فريق إلى سجلات منفصلة؟","تكفي مخالفة مؤكّدة لرفض الادعاء وفق هذا الشرط. تحقّق من الأمور المجهولة قبل استخدام التقريرين لغرض آخر.","ارجع إلى التقريرين الأصليين للتحقّق من البنود المجهولة.","وفقًا لمدخلاتك تتحقّق الشروط الستة. احتفظ بالفقرتين ودليل كلّ قرار.","لماذا لا يكفي عدّ الروابط؟","أجاب مساعد بحث واحد عن ٢٤ سؤالًا من أسئلة الأعمال مرتين. من أصل ٤٨ إجابة، تضمّنت ٤٤ إجابة استشهادين على الأقل مع احتساب التكرار. واحتوت ٤٢ إجابة على عنوانين مختلفين على الأقل، و٣٦ إجابة على مضيفين مختلفين على الأقل. لا تحدّد هذه الأعداد عدد المصادر المستقلّة المؤيّدة لكلّ ادعاء.","في الرد الأول على السؤال ١٢، استشهد المساعد بكلّ واحد من ثلاثة عناوين مرتين. تعود العناوين الثلاثة إلى مضيف واحد. الحالات التدريبية الست عشرة افتراضية ومنفصلة عن الدراسة. لم نقيّم أي نموذج بهذه الحالات.","البيانات والمنهج وطريقة الاقتباس","أُعدّ بمساعدة الذكاء الاصطناعي ولم يخضع لمراجعة مستقلة. تعمل الصفحة محليًّا ولا تحفظ إجاباتك. تحتاج الروابط الخارجية إلى اتصال بالإنترنت.","الحالة","اللغة","للمخالفة المؤكّدة أولوية على المعلومة الناقصة. إذا لم تجد مخالفة وبقيت معلومة أساسية مجهولة، فاختر «نحتاج إلى دليل».","التقريران","تتحدّث النتيجة عند تغيير الاختيارات.","راجع النتائج","أجبت عن الحالات الست عشرة. يمكنك اختيار أيّ حالة من القائمة أعلاه لمراجعتها."]},"links":{"en":{"about":"https://a-samadi.com/about.html","guide":"https://github.com/ahmadreza-smdi/ai-citation-stability/releases/tag/source-check-v1.0.0"},"fa":{"about":"https://a-samadi.com/fa/about.html","guide":"https://github.com/ahmadreza-smdi/ai-citation-stability/releases/tag/source-check-v1.0.0"},"ar":{"about":"https://a-samadi.com/ar/about.html","guide":"https://github.com/ahmadreza-smdi/ai-citation-stability/releases/tag/source-check-v1.0.0"}},"cases":[{"code":"S01","notes":[{"case":"S01","link":"1","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"1"},{"case":"S01","link":"2","host":"2","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"2","records":"1"}],"match":"S12","decision":"no","failed":"records","missing":""},{"code":"S02","notes":[{"case":"S02","link":"1","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"1"},{"case":"S02","link":"2","host":"2","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"2","records":"2"}],"match":"S16","decision":"yes","failed":"","missing":""},{"code":"S03","notes":[{"case":"S03","link":"1","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"1"},{"case":"S03","link":"2","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"2","records":"2"}],"match":"S15","decision":"yes","failed":"","missing":""},{"code":"S04","notes":[{"case":"S04","link":"1","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"1"},{"case":"S04","link":"2","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"2"}],"match":"S14","decision":"no","failed":"team","missing":""},{"code":"S05","notes":[{"case":"S05","link":"1","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"1"},{"case":"S05","link":"2","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"2","records":"2"}],"match":"S11","decision":"yes","failed":"","missing":""},{"code":"S06","notes":[{"case":"S06","link":"1","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"1"},{"case":"S06","link":"2","host":"2","supplier":"A","timing":"resolution","stat":"median","funding":"independent","team":"2","records":"2"}],"match":"S09","decision":"no","failed":"timing","missing":""},{"code":"S07","notes":[{"case":"S07","link":"1","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"1"},{"case":"S07","link":"2","host":"1","supplier":"B","timing":"first_reply","stat":"median","funding":"independent","team":"2","records":"2"}],"match":"S10","decision":"no","failed":"supplier","missing":""},{"code":"S08","notes":[{"case":"S08","link":"1","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"1"},{"case":"S08","link":"2","host":"2","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"2","records":"2"}],"match":"S13","decision":"yes","failed":"","missing":""},{"code":"S09","notes":[{"case":"S09","link":"1","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"1"},{"case":"S09","link":"2","host":"2","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"2","records":"2"}],"match":"S06","decision":"yes","failed":"","missing":""},{"code":"S10","notes":[{"case":"S10","link":"1","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"1"},{"case":"S10","link":"2","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"2","records":"2"}],"match":"S07","decision":"yes","failed":"","missing":""},{"code":"S11","notes":[{"case":"S11","link":"1","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"1"},{"case":"S11","link":"2","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"?","team":"2","records":"2"}],"match":"S05","decision":"unknown","failed":"","missing":"funding"},{"code":"S12","notes":[{"case":"S12","link":"1","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"1"},{"case":"S12","link":"2","host":"2","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"2","records":"2"}],"match":"S01","decision":"yes","failed":"","missing":""},{"code":"S13","notes":[{"case":"S13","link":"1","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"1"},{"case":"S13","link":"2","host":"2","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"2","records":"?"}],"match":"S08","decision":"unknown","failed":"","missing":"records"},{"code":"S14","notes":[{"case":"S14","link":"1","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"1"},{"case":"S14","link":"2","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"2","records":"2"}],"match":"S04","decision":"yes","failed":"","missing":""},{"code":"S15","notes":[{"case":"S15","link":"1","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"1"},{"case":"S15","link":"2","host":"1","supplier":"A","timing":"first_reply","stat":"mean","funding":"independent","team":"2","records":"2"}],"match":"S03","decision":"no","failed":"stat","missing":""},{"code":"S16","notes":[{"case":"S16","link":"1","host":"1","supplier":"A","timing":"first_reply","stat":"median","funding":"independent","team":"1","records":"1"},{"case":"S16","link":"2","host":"2","supplier":"A","timing":"first_reply","stat":"median","funding":"supplier","team":"2","records":"2"}],"match":"S02","decision":"no","failed":"funding","missing":""}]};
+const id = key => document.getElementById(key);
+const choices = ['yes','no','unknown'];
+const fields = ['host','supplier','timing','stat','funding','team','records'];
+const labels = {first_reply:22, resolution:23, median:24, mean:25, independent:26, supplier:27, '?':28};
+const reasons = {supplier:39, timing:40, stat:41, funding:42, team:43, records:44};
+let lang = ['en','fa','ar'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'en';
+let item = 0, mode = 0;
+const answers = new Map(), manual = Array(6).fill('unknown');
+const msg = i => locales[lang][i];
+const number = v => new Intl.NumberFormat({en:'en',fa:'fa-IR',ar:'ar-EG'}[lang]).format(v);
+const text = (key, value) => {id(key).textContent = value};
+const button = (label, action) => {
+  const b = document.createElement('button');
+  b.type = 'button'; b.textContent = label;
+  b.addEventListener('click', action);
+  return b;
+};
+function move(n) {
+  item = (n+cases.length)%cases.length;
+  drawCase();
+  id('claim').focus();
+}
+function drawCase(){
+  const c=cases[item];
+  id('case').value=c.code;
+  text('position',number(item+1)+' '+msg(7)+' '+number(cases.length));
+  const rows=id('rows');
+  rows.replaceChildren();
+  fields.forEach((key,i)=>{
+    const row=document.createElement('tr');
+    const head=document.createElement('th');
+    head.scope='row'; head.textContent=msg(i+15); row.append(head);
+    c.notes.forEach(r=>{
+      const cell=document.createElement('td');
+      const value=r[key];
+      cell.textContent=Object.hasOwn(labels,value)?msg(labels[value]):/^[12]$/.test(value)?number(Number(value)):value;
+      row.append(cell);
+    });
+    rows.append(row);
+  });
+  const reply=answers.get(item);
+  const known=reply!==undefined;
+  const buttons=id('choices');
+  buttons.replaceChildren();
+  choices.forEach((value,i)=>{
+    const b=button(msg(30+i),()=>{
+      if(answers.has(item)) return;
+      answers.set(item,value);
+      drawCase();
+      id('explanation').focus();
+    });
+    b.disabled=known;
+    if(reply===value) b.className='chosen';
+    buttons.append(b);
+  });
+  const right=Array.from(answers.entries()).filter(([n,v])=>v===cases[n].decision).length;
+  text('score',msg(8)+' '+number(right)+' · '+msg(9)+' '+number(answers.size)+' '+msg(7)+' '+number(cases.length));
+  id('explanation').hidden=!known;
+  id('match').hidden=!known;
+  if(known){
+    text('verdict',msg(c.decision===reply?36:37)+' · '+msg(30+choices.indexOf(c.decision)));
+    const reason=c.failed?reasons[c.failed]:c.missing?(c.missing==='funding'?45:46):38;
+    text('reason',msg(reason));
+    text('match',msg(33)+' '+c.match);
+    if(c.failed||c.missing)rows.children[fields.indexOf(c.failed||c.missing)].classList.add('mark');
+  }
+  id('complete').hidden=answers.size!==cases.length;
+}
+function review(){
+  const verdict=manual.includes('no')?1:manual.includes('unknown')?2:0;
+  text('decision',msg(30+verdict));
+  text('why',msg([57,55,56][verdict]));
+}
+function drawReview(){
+  const target=id('fields');
+  target.replaceChildren();
+  manual.forEach((v,n)=>{
+    const group=document.createElement('div'), label=document.createElement('label'), select=document.createElement('select');
+    label.htmlFor=select.id='review-'+n;
+    label.textContent=msg(49+n);
+    [2,0,1].forEach(i=>select.add(new Option(msg(26+i),choices[i])));
+    select.value=v;
+    select.addEventListener('change',()=>{manual[n]=select.value;review()});
+    group.append(label,select);
+    target.append(group);
+  });
+  review();
+}
+function switchMode(n){
+  mode=n;
+  ['practice','check'].forEach((key,i)=>{
+    id(key).hidden=i!==mode;
+    id(key+'-button').setAttribute('aria-pressed',String(i===mode));
+  });
+}
+function display(){
+  const html=document.documentElement;
+  html.lang=lang;
+  html.dir=lang==='en'?'ltr':'rtl';
+  document.title=msg(0)+' | '+msg(1);
+  document.querySelectorAll('[data-copy]').forEach(x=>{x.textContent=msg(Number(x.dataset.copy))});
+  document.querySelectorAll('[data-lang]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.lang===lang)));
+  id('about').href=links[lang].about;
+  id('more').href=links[lang].guide;
+  id('case').setAttribute('aria-label',msg(6));
+  id('case').replaceChildren(...cases.map(c=>new Option(msg(63)+' '+c.code,c.code)));
+  drawCase(); drawReview(); switchMode(mode);
+}
+document.querySelectorAll('[data-lang]').forEach(x=>x.addEventListener('click',()=>{
+  lang=x.dataset.lang;display();
+}));
+id('case').addEventListener('change',()=>{item=id('case').selectedIndex;drawCase()});
+id('prev').onclick=()=>move(item-1);
+id('next').onclick=()=>move(item+1);
+id('match').onclick=()=>move(cases.findIndex(c=>c.code===cases[item].match));
+id('practice-button').onclick=()=>switchMode(0);
+id('check-button').onclick=()=>switchMode(1);
+display();
+</script></body></html>

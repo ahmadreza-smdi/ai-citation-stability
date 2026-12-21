@@ -1,0 +1,17 @@
+case,decision,failed,missing
+S01,no,records,
+S02,yes,,
+S03,yes,,
+S04,no,team,
+S05,yes,,
+S06,no,timing,
+S07,no,supplier,
+S08,yes,,
+S09,yes,,
+S10,yes,,
+S11,unknown,,funding
+S12,yes,,
+S13,unknown,,records
+S14,yes,,
+S15,no,stat,
+S16,no,funding,

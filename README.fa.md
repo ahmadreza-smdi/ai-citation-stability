@@ -12,6 +12,8 @@
 
 [دریافت داده‌ها و ابزار آفلاین](https://github.com/ahmadreza-smdi/ai-citation-stability/archive/refs/heads/main.zip) · [موضوع ۲۴ پرسش](questions.csv) · [جدول نتایج](results.csv)
 
+**آیا این عدد را نقل می‌کنید؟** در دو گزارش، زمان پاسخ‌گویی یک شرکت ده دقیقه اعلام شده است. [سوابق دو گزارش را مقایسه کنید](source-check/fa.md) یا [تمرین آفلاین را بگیرید](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html).
+
 ## دو پاسخ را مقایسه کنید
 
 فایل فشرده را باز کنید و **compare.html** را در مرورگر اجرا کنید. در بالای صفحه «فارسی» و بعد «مقایسهٔ پیوندهای شما» را انتخاب کنید. برای آشنایی با ابزار، «آزمایش با نمونه» را بزنید.
