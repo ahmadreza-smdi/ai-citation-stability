@@ -1,0 +1,5 @@
+id,expected
+hours,https://example.org/#hours
+desk,https://example.org/guides/delivery/#exceptions
+delivery-day,https://example.org/guides/delivery/#dates
+returns,https://example.org/returns/#conditions

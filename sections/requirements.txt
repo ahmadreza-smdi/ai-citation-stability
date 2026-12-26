@@ -1,0 +1,8 @@
+trafilatura==2.3.1
+courlan==1.4.0
+lxml==6.2.1
+lxml-html-clean==0.4.6
+htmldate==1.11.0
+justext==3.0.2
+readability-lxml==0.9
+markdown-it-py==4.3.0

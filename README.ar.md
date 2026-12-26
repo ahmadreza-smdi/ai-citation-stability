@@ -12,6 +12,8 @@
 
 **هل تعتمد هذا الرقم؟** يذكر تقريران أن زمن رد المورّد عشر دقائق. [قارن السجلات التي استند إليها التقريران](source-check/ar.md) أو [نزّل التمرين دون اتصال](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html).
 
+**كم رابطًا يبقى بعد استخراج النص؟** عند استخدام العناوين الكاملة مع إحدى الأدوات وصلت الروابط الاثنا عشر المتبقية إلى الأقسام الصحيحة. وفي المصدر ١٥٦ وجهة. [افحص الروابط المفقودة](sections/ar.md) · [قارن الأداتين دون اتصال](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/section-links-v1.0.0/Samadi-Section-Links.html)
+
 ## جرّب المقارنة على جهازك
 
 ١. فك ضغط الملف وافتح **compare.html** في متصفحك، ثم اختر «العربية».

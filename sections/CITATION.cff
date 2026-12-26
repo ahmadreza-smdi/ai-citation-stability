@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+type: dataset
+title: "How to test citation links before an AI system reads a page"
+version: "1.0.0"
+date-released: 2026-12-26
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+    website: "https://a-samadi.com/about.html"
+message: "Cite this version for the comparison of section destinations on one website. No AI answers were tested."
+url: "https://github.com/ahmadreza-smdi/ai-citation-stability/releases/tag/section-links-v1.0.0"

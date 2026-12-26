@@ -14,6 +14,8 @@ Across 24 business questions asked twice, **11 pairs** contained at least one ad
 
 **Would you quote the number?** Two reports put a supplier’s response time at ten minutes. [Compare the records behind the reports](source-check/README.md) or [download the offline exercise](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/source-check-v1.0.0/Samadi-Source-Check.html).
 
+**Do citation links survive text extraction?** With full addresses, 12 of 12 retained links led to the right section in one reader. The input had 156 destinations. [Check the missing links](sections/README.md) or [compare two text readers offline](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/section-links-v1.0.0/Samadi-Section-Links.html).
+
 ## Check a pair of answers
 
 Extract the download and open **compare.html** in a browser. Select **Compare your links** and try the example. To use your own answers, clear the fields and paste one public link per line. If you saved both search logs, you can compare those too. Without them the tool leaves the search comparison unknown.
