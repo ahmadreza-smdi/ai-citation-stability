@@ -18,6 +18,8 @@
 
 **[چرا کنار پیوند منبع، نام کارفرما به‌جای نام سایت می‌آید؟](profiles/README.fa.md)** در ۳۶ جفت صفحهٔ معرفی فرضی، با جابه‌جایی اطلاعات کارفرما تعداد تطابق‌های دقیق نام سایت در Trafilatura از ۲۲ به ۳۴ رسید. ابزار Readability در هر دو حالت ۳۶ تطابق داشت. [مقایسهٔ آفلاین نام سایت و نویسنده](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/profile-credit-v1.0.0/Samadi-Citation-Profiles.html)
 
+**[اگر یک پیوند دو بار تکرار شود، در پاسخ بعدی هم می‌آید؟](counts/README.fa.md)** نتیجه به انتخاب پرسش‌ها بستگی دارد. در یک پاسخ، شش ارجاع به سه نشانی روی یک میزبان دیده می‌شود. [شمارندهٔ آفلاین پیوندها](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/citation-counts-v1.0.0/Samadi-Citation-Counts.html)
+
 ## دو پاسخ را مقایسه کنید
 
 فایل فشرده را باز کنید و **compare.html** را در مرورگر اجرا کنید. در بالای صفحه «فارسی» و بعد «مقایسهٔ پیوندهای شما» را انتخاب کنید. برای آشنایی با ابزار، «آزمایش با نمونه» را بزنید.

@@ -16,6 +16,8 @@
 
 **[لماذا يظهر اسم جهة العمل بدلًا من اسم الموقع في الاستشهاد؟](profiles/README.ar.md)** في ٣٦ زوجًا من صفحات التعريف الافتراضية، ارتفع عدد الأسماء المطابقة في Trafilatura من ٢٢ إلى ٣٤ بعد نقل بيانات جهة العمل. أعادت أداة Readability الاسم الصحيح في الحالات الـ٣٦ في كلا الترتيبين. [قارن اسم الموقع واسم المؤلف دون اتصال](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/profile-credit-v1.0.0/Samadi-Citation-Profiles.html)
 
+**[إذا ورد رابط مرتين، فهل يعود في الإجابة التالية؟](counts/README.ar.md)** تتغير النتيجة بحسب الأسئلة التي تدخل في المقارنة. في إحدى الإجابات ستة استشهادات بثلاثة عناوين على مضيف واحد. [عدّ الروابط دون اتصال](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/citation-counts-v1.0.0/Samadi-Citation-Counts.html)
+
 ## جرّب المقارنة على جهازك
 
 ١. فك ضغط الملف وافتح **compare.html** في متصفحك، ثم اختر «العربية».

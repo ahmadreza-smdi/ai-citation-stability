@@ -1,0 +1,25 @@
+pair,language,topic_en,topic_fa,searches_a,searches_b
+Q01,en,Comparing two documents in ChatGPT,مقایسهٔ دو سند با چت‌جی‌پی‌تی,1,1
+Q02,en,Writing a comparison prompt in ChatGPT,نوشتن درخواست مقایسه برای چت‌جی‌پی‌تی,1,1
+Q03,en,Comparing documents with AI,مقایسهٔ سندها با هوش مصنوعی,1,1
+Q04,en,When to avoid AI at work,چه وقت در محل کار از هوش مصنوعی استفاده نکنیم,1,1
+Q05,en,Trusting AI with financial data,اعتماد به هوش مصنوعی در کار با داده‌های مالی,1,1
+Q06,en,When a person needs to review a result,چه وقت بازبینی انسانی لازم است,1,1
+Q07,en,Permissions for an AI agent,سطح دسترسی عامل هوش مصنوعی,1,1
+Q08,en,Approval before an agent acts,تأیید پیش از اقدام عامل,1,1
+Q09,en,Cost per task,هزینهٔ هر کار,1,1
+Q10,en,Estimating agent costs,برآورد هزینهٔ عامل,2,2
+Q11,en,Introducing AI in a small business,شروع استفاده از هوش مصنوعی در کسب‌وکار کوچک,1,1
+Q12,en,Choosing a first business use,انتخاب اولین کاربرد در کسب‌وکار,1,1
+Q13,fa,Comparing two files with AI,مقایسهٔ دو فایل با هوش مصنوعی,1,1
+Q14,fa,File comparison in ChatGPT,مقایسهٔ فایل‌ها در چت‌جی‌پی‌تی,1,1
+Q15,fa,Prompting for a document comparison,نوشتن درخواست مقایسهٔ سندها,1,1
+Q16,fa,Why AI gives wrong answers,علت پاسخ اشتباه هوش مصنوعی,1,1
+Q17,fa,AI hallucinations,توهم هوش مصنوعی,1,1
+Q18,fa,Trust in AI answers,اعتماد به پاسخ هوش مصنوعی,1,1
+Q19,fa,Definition of an AI agent,تعریف عامل هوش مصنوعی,1,1
+Q20,fa,What agents do,کاربردهای عامل هوش مصنوعی,1,1
+Q21,fa,Cost to build an agent,هزینهٔ ساخت عامل,1,2
+Q22,fa,Agent pricing,قیمت عامل,1,2
+Q23,fa,AI in business,هوش مصنوعی در کسب‌وکار,1,1
+Q24,fa,AI for managers,هوش مصنوعی برای مدیران,1,1

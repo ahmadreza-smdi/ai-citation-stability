@@ -18,6 +18,8 @@ Across 24 business questions asked twice, **11 pairs** contained at least one ad
 
 **[Why does a citation show the employer instead of the site name?](profiles/README.md)** In 36 pairs of fictional profiles, moving the employer record changed exact site matches in Trafilatura from 22 to 34. Mozilla Readability matched all 36 in both layouts. [Compare the site name and byline offline](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/profile-credit-v1.0.0/Samadi-Citation-Profiles.html).
 
+**[Does a link cited twice come back in the next AI answer?](counts/README.md)** In this AI citation analysis, the answer depends on which questions you include. One reply shows six citations to three URLs on one host. [Count links offline](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/citation-counts-v1.0.0/Samadi-Citation-Counts.html).
+
 ## Check a pair of answers
 
 Extract the download and open **compare.html** in a browser. Select **Compare your links** and try the example. To use your own answers, clear the fields and paste one public link per line. If you saved both search logs, you can compare those too. Without them the tool leaves the search comparison unknown.

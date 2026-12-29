@@ -1,0 +1,8 @@
+question,url_code,first,second
+Permissions,A,2,1
+Permissions,B,1,1
+Permissions,C,1,0
+Permissions,D,0,1
+Refunds,A,1,2
+Refunds,B,2,0
+Refunds,C,0,1

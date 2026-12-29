@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+type: dataset
+title: "If an AI cites a link twice, will it cite it again? Citation counts and recurrence in 48 answers"
+version: "1.0.0"
+date-released: 2026-12-29
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+    website: "https://a-samadi.com/about.html"
+message: "Cite this analysis for the comparison of repeated and single links in 24 pairs of answers."
+url: "https://github.com/ahmadreza-smdi/ai-citation-stability/releases/tag/citation-counts-v1.0.0"
