@@ -1,0 +1,7 @@
+reader,kind,correct_both,corrected,lost,neither
+Trafilatura,personal,6,6,0,0
+Trafilatura,company,10,0,0,2
+Trafilatura,journal,6,6,0,0
+Readability,personal,12,0,0,0
+Readability,company,12,0,0,0
+Readability,journal,12,0,0,0

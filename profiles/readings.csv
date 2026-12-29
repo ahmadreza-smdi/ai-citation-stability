@@ -1,0 +1,145 @@
+pair,lang,kind,size,meta,layout,author,employer,publisher,site,url,reader,observed_site,observed_author,site_match,author_match
+en-personal-short-0,en,personal,short,0,separate,Hana Farid,MEO,Hana Farid,Hana Farid,https://profile.example/en/,Trafilatura,Hana Farid,,1,0
+en-personal-short-0,en,personal,short,0,separate,Hana Farid,MEO,Hana Farid,Hana Farid,https://profile.example/en/,Readability,Hana Farid,,1,0
+en-personal-short-0,en,personal,short,0,inside,Hana Farid,MEO,Hana Farid,Hana Farid,https://profile.example/en/,Trafilatura,Hana Farid,,1,0
+en-personal-short-0,en,personal,short,0,inside,Hana Farid,MEO,Hana Farid,Hana Farid,https://profile.example/en/,Readability,Hana Farid,,1,0
+en-personal-short-1,en,personal,short,1,separate,Hana Farid,MEO,Hana Farid,Hana Farid,https://profile.example/en/,Trafilatura,Hana Farid,Hana Farid,1,1
+en-personal-short-1,en,personal,short,1,separate,Hana Farid,MEO,Hana Farid,Hana Farid,https://profile.example/en/,Readability,Hana Farid,Hana Farid,1,1
+en-personal-short-1,en,personal,short,1,inside,Hana Farid,MEO,Hana Farid,Hana Farid,https://profile.example/en/,Trafilatura,Hana Farid,Hana Farid,1,1
+en-personal-short-1,en,personal,short,1,inside,Hana Farid,MEO,Hana Farid,Hana Farid,https://profile.example/en/,Readability,Hana Farid,Hana Farid,1,1
+en-personal-long-0,en,personal,long,0,separate,Hana Farid,Meadow Observatory,Hana Farid,Hana Farid,https://profile.example/en/,Trafilatura,Meadow Observatory,,0,0
+en-personal-long-0,en,personal,long,0,separate,Hana Farid,Meadow Observatory,Hana Farid,Hana Farid,https://profile.example/en/,Readability,Hana Farid,,1,0
+en-personal-long-0,en,personal,long,0,inside,Hana Farid,Meadow Observatory,Hana Farid,Hana Farid,https://profile.example/en/,Trafilatura,Hana Farid,,1,0
+en-personal-long-0,en,personal,long,0,inside,Hana Farid,Meadow Observatory,Hana Farid,Hana Farid,https://profile.example/en/,Readability,Hana Farid,,1,0
+en-personal-long-1,en,personal,long,1,separate,Hana Farid,Meadow Observatory,Hana Farid,Hana Farid,https://profile.example/en/,Trafilatura,Meadow Observatory,Hana Farid,0,1
+en-personal-long-1,en,personal,long,1,separate,Hana Farid,Meadow Observatory,Hana Farid,Hana Farid,https://profile.example/en/,Readability,Hana Farid,Hana Farid,1,1
+en-personal-long-1,en,personal,long,1,inside,Hana Farid,Meadow Observatory,Hana Farid,Hana Farid,https://profile.example/en/,Trafilatura,Hana Farid,Hana Farid,1,1
+en-personal-long-1,en,personal,long,1,inside,Hana Farid,Meadow Observatory,Hana Farid,Hana Farid,https://profile.example/en/,Readability,Hana Farid,Hana Farid,1,1
+en-company-short-0,en,company,short,0,separate,Hana Farid,MEO,MEO,MEO,https://profile.example/en/,Trafilatura,MEO,,1,0
+en-company-short-0,en,company,short,0,separate,Hana Farid,MEO,MEO,MEO,https://profile.example/en/,Readability,MEO,,1,0
+en-company-short-0,en,company,short,0,inside,Hana Farid,MEO,MEO,MEO,https://profile.example/en/,Trafilatura,MEO,,1,0
+en-company-short-0,en,company,short,0,inside,Hana Farid,MEO,MEO,MEO,https://profile.example/en/,Readability,MEO,,1,0
+en-company-short-1,en,company,short,1,separate,Hana Farid,MEO,MEO,MEO,https://profile.example/en/,Trafilatura,MEO,Hana Farid,1,1
+en-company-short-1,en,company,short,1,separate,Hana Farid,MEO,MEO,MEO,https://profile.example/en/,Readability,MEO,Hana Farid,1,1
+en-company-short-1,en,company,short,1,inside,Hana Farid,MEO,MEO,MEO,https://profile.example/en/,Trafilatura,MEO,Hana Farid,1,1
+en-company-short-1,en,company,short,1,inside,Hana Farid,MEO,MEO,MEO,https://profile.example/en/,Readability,MEO,Hana Farid,1,1
+en-company-long-0,en,company,long,0,separate,Hana Farid,Meadow Observatory,Meadow Observatory,Meadow Observatory,https://profile.example/en/,Trafilatura,Meadow Observatory,,1,0
+en-company-long-0,en,company,long,0,separate,Hana Farid,Meadow Observatory,Meadow Observatory,Meadow Observatory,https://profile.example/en/,Readability,Meadow Observatory,,1,0
+en-company-long-0,en,company,long,0,inside,Hana Farid,Meadow Observatory,Meadow Observatory,Meadow Observatory,https://profile.example/en/,Trafilatura,Meadow Observatory,,1,0
+en-company-long-0,en,company,long,0,inside,Hana Farid,Meadow Observatory,Meadow Observatory,Meadow Observatory,https://profile.example/en/,Readability,Meadow Observatory,,1,0
+en-company-long-1,en,company,long,1,separate,Hana Farid,Meadow Observatory,Meadow Observatory,Meadow Observatory,https://profile.example/en/,Trafilatura,Meadow Observatory,Hana Farid,1,1
+en-company-long-1,en,company,long,1,separate,Hana Farid,Meadow Observatory,Meadow Observatory,Meadow Observatory,https://profile.example/en/,Readability,Meadow Observatory,Hana Farid,1,1
+en-company-long-1,en,company,long,1,inside,Hana Farid,Meadow Observatory,Meadow Observatory,Meadow Observatory,https://profile.example/en/,Trafilatura,Meadow Observatory,Hana Farid,1,1
+en-company-long-1,en,company,long,1,inside,Hana Farid,Meadow Observatory,Meadow Observatory,Meadow Observatory,https://profile.example/en/,Readability,Meadow Observatory,Hana Farid,1,1
+en-journal-short-0,en,journal,short,0,separate,Hana Farid,MEO,MEO,Leaf Notes,https://profile.example/en/,Trafilatura,Leaf Notes,,1,0
+en-journal-short-0,en,journal,short,0,separate,Hana Farid,MEO,MEO,Leaf Notes,https://profile.example/en/,Readability,Leaf Notes,,1,0
+en-journal-short-0,en,journal,short,0,inside,Hana Farid,MEO,MEO,Leaf Notes,https://profile.example/en/,Trafilatura,Leaf Notes,,1,0
+en-journal-short-0,en,journal,short,0,inside,Hana Farid,MEO,MEO,Leaf Notes,https://profile.example/en/,Readability,Leaf Notes,,1,0
+en-journal-short-1,en,journal,short,1,separate,Hana Farid,MEO,MEO,Leaf Notes,https://profile.example/en/,Trafilatura,Leaf Notes,Hana Farid,1,1
+en-journal-short-1,en,journal,short,1,separate,Hana Farid,MEO,MEO,Leaf Notes,https://profile.example/en/,Readability,Leaf Notes,Hana Farid,1,1
+en-journal-short-1,en,journal,short,1,inside,Hana Farid,MEO,MEO,Leaf Notes,https://profile.example/en/,Trafilatura,Leaf Notes,Hana Farid,1,1
+en-journal-short-1,en,journal,short,1,inside,Hana Farid,MEO,MEO,Leaf Notes,https://profile.example/en/,Readability,Leaf Notes,Hana Farid,1,1
+en-journal-long-0,en,journal,long,0,separate,Hana Farid,Meadow Observatory,Meadow Observatory,Leaf Notes,https://profile.example/en/,Trafilatura,Meadow Observatory,,0,0
+en-journal-long-0,en,journal,long,0,separate,Hana Farid,Meadow Observatory,Meadow Observatory,Leaf Notes,https://profile.example/en/,Readability,Leaf Notes,,1,0
+en-journal-long-0,en,journal,long,0,inside,Hana Farid,Meadow Observatory,Meadow Observatory,Leaf Notes,https://profile.example/en/,Trafilatura,Leaf Notes,,1,0
+en-journal-long-0,en,journal,long,0,inside,Hana Farid,Meadow Observatory,Meadow Observatory,Leaf Notes,https://profile.example/en/,Readability,Leaf Notes,,1,0
+en-journal-long-1,en,journal,long,1,separate,Hana Farid,Meadow Observatory,Meadow Observatory,Leaf Notes,https://profile.example/en/,Trafilatura,Meadow Observatory,Hana Farid,0,1
+en-journal-long-1,en,journal,long,1,separate,Hana Farid,Meadow Observatory,Meadow Observatory,Leaf Notes,https://profile.example/en/,Readability,Leaf Notes,Hana Farid,1,1
+en-journal-long-1,en,journal,long,1,inside,Hana Farid,Meadow Observatory,Meadow Observatory,Leaf Notes,https://profile.example/en/,Trafilatura,Leaf Notes,Hana Farid,1,1
+en-journal-long-1,en,journal,long,1,inside,Hana Farid,Meadow Observatory,Meadow Observatory,Leaf Notes,https://profile.example/en/,Readability,Leaf Notes,Hana Farid,1,1
+fa-personal-short-0,fa,personal,short,0,separate,هانا فرید,سبز,هانا فرید,هانا فرید,https://profile.example/fa/,Trafilatura,هانا فرید,,1,0
+fa-personal-short-0,fa,personal,short,0,separate,هانا فرید,سبز,هانا فرید,هانا فرید,https://profile.example/fa/,Readability,هانا فرید,,1,0
+fa-personal-short-0,fa,personal,short,0,inside,هانا فرید,سبز,هانا فرید,هانا فرید,https://profile.example/fa/,Trafilatura,هانا فرید,,1,0
+fa-personal-short-0,fa,personal,short,0,inside,هانا فرید,سبز,هانا فرید,هانا فرید,https://profile.example/fa/,Readability,هانا فرید,,1,0
+fa-personal-short-1,fa,personal,short,1,separate,هانا فرید,سبز,هانا فرید,هانا فرید,https://profile.example/fa/,Trafilatura,هانا فرید,هانا فرید,1,1
+fa-personal-short-1,fa,personal,short,1,separate,هانا فرید,سبز,هانا فرید,هانا فرید,https://profile.example/fa/,Readability,هانا فرید,هانا فرید,1,1
+fa-personal-short-1,fa,personal,short,1,inside,هانا فرید,سبز,هانا فرید,هانا فرید,https://profile.example/fa/,Trafilatura,هانا فرید,هانا فرید,1,1
+fa-personal-short-1,fa,personal,short,1,inside,هانا فرید,سبز,هانا فرید,هانا فرید,https://profile.example/fa/,Readability,هانا فرید,هانا فرید,1,1
+fa-personal-long-0,fa,personal,long,0,separate,هانا فرید,پژوهشگاه باغ‌های شهری,هانا فرید,هانا فرید,https://profile.example/fa/,Trafilatura,پژوهشگاه باغهای شهری,,0,0
+fa-personal-long-0,fa,personal,long,0,separate,هانا فرید,پژوهشگاه باغ‌های شهری,هانا فرید,هانا فرید,https://profile.example/fa/,Readability,هانا فرید,,1,0
+fa-personal-long-0,fa,personal,long,0,inside,هانا فرید,پژوهشگاه باغ‌های شهری,هانا فرید,هانا فرید,https://profile.example/fa/,Trafilatura,هانا فرید,,1,0
+fa-personal-long-0,fa,personal,long,0,inside,هانا فرید,پژوهشگاه باغ‌های شهری,هانا فرید,هانا فرید,https://profile.example/fa/,Readability,هانا فرید,,1,0
+fa-personal-long-1,fa,personal,long,1,separate,هانا فرید,پژوهشگاه باغ‌های شهری,هانا فرید,هانا فرید,https://profile.example/fa/,Trafilatura,پژوهشگاه باغهای شهری,هانا فرید,0,1
+fa-personal-long-1,fa,personal,long,1,separate,هانا فرید,پژوهشگاه باغ‌های شهری,هانا فرید,هانا فرید,https://profile.example/fa/,Readability,هانا فرید,هانا فرید,1,1
+fa-personal-long-1,fa,personal,long,1,inside,هانا فرید,پژوهشگاه باغ‌های شهری,هانا فرید,هانا فرید,https://profile.example/fa/,Trafilatura,هانا فرید,هانا فرید,1,1
+fa-personal-long-1,fa,personal,long,1,inside,هانا فرید,پژوهشگاه باغ‌های شهری,هانا فرید,هانا فرید,https://profile.example/fa/,Readability,هانا فرید,هانا فرید,1,1
+fa-company-short-0,fa,company,short,0,separate,هانا فرید,سبز,سبز,سبز,https://profile.example/fa/,Trafilatura,سبز,,1,0
+fa-company-short-0,fa,company,short,0,separate,هانا فرید,سبز,سبز,سبز,https://profile.example/fa/,Readability,سبز,,1,0
+fa-company-short-0,fa,company,short,0,inside,هانا فرید,سبز,سبز,سبز,https://profile.example/fa/,Trafilatura,سبز,,1,0
+fa-company-short-0,fa,company,short,0,inside,هانا فرید,سبز,سبز,سبز,https://profile.example/fa/,Readability,سبز,,1,0
+fa-company-short-1,fa,company,short,1,separate,هانا فرید,سبز,سبز,سبز,https://profile.example/fa/,Trafilatura,سبز,هانا فرید,1,1
+fa-company-short-1,fa,company,short,1,separate,هانا فرید,سبز,سبز,سبز,https://profile.example/fa/,Readability,سبز,هانا فرید,1,1
+fa-company-short-1,fa,company,short,1,inside,هانا فرید,سبز,سبز,سبز,https://profile.example/fa/,Trafilatura,سبز,هانا فرید,1,1
+fa-company-short-1,fa,company,short,1,inside,هانا فرید,سبز,سبز,سبز,https://profile.example/fa/,Readability,سبز,هانا فرید,1,1
+fa-company-long-0,fa,company,long,0,separate,هانا فرید,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,https://profile.example/fa/,Trafilatura,پژوهشگاه باغهای شهری,,0,0
+fa-company-long-0,fa,company,long,0,separate,هانا فرید,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,https://profile.example/fa/,Readability,پژوهشگاه باغ‌های شهری,,1,0
+fa-company-long-0,fa,company,long,0,inside,هانا فرید,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,https://profile.example/fa/,Trafilatura,پژوهشگاه باغهای شهری,,0,0
+fa-company-long-0,fa,company,long,0,inside,هانا فرید,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,https://profile.example/fa/,Readability,پژوهشگاه باغ‌های شهری,,1,0
+fa-company-long-1,fa,company,long,1,separate,هانا فرید,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,https://profile.example/fa/,Trafilatura,پژوهشگاه باغهای شهری,هانا فرید,0,1
+fa-company-long-1,fa,company,long,1,separate,هانا فرید,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,https://profile.example/fa/,Readability,پژوهشگاه باغ‌های شهری,هانا فرید,1,1
+fa-company-long-1,fa,company,long,1,inside,هانا فرید,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,https://profile.example/fa/,Trafilatura,پژوهشگاه باغهای شهری,هانا فرید,0,1
+fa-company-long-1,fa,company,long,1,inside,هانا فرید,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,https://profile.example/fa/,Readability,پژوهشگاه باغ‌های شهری,هانا فرید,1,1
+fa-journal-short-0,fa,journal,short,0,separate,هانا فرید,سبز,سبز,برگ,https://profile.example/fa/,Trafilatura,برگ,,1,0
+fa-journal-short-0,fa,journal,short,0,separate,هانا فرید,سبز,سبز,برگ,https://profile.example/fa/,Readability,برگ,,1,0
+fa-journal-short-0,fa,journal,short,0,inside,هانا فرید,سبز,سبز,برگ,https://profile.example/fa/,Trafilatura,برگ,,1,0
+fa-journal-short-0,fa,journal,short,0,inside,هانا فرید,سبز,سبز,برگ,https://profile.example/fa/,Readability,برگ,,1,0
+fa-journal-short-1,fa,journal,short,1,separate,هانا فرید,سبز,سبز,برگ,https://profile.example/fa/,Trafilatura,برگ,هانا فرید,1,1
+fa-journal-short-1,fa,journal,short,1,separate,هانا فرید,سبز,سبز,برگ,https://profile.example/fa/,Readability,برگ,هانا فرید,1,1
+fa-journal-short-1,fa,journal,short,1,inside,هانا فرید,سبز,سبز,برگ,https://profile.example/fa/,Trafilatura,برگ,هانا فرید,1,1
+fa-journal-short-1,fa,journal,short,1,inside,هانا فرید,سبز,سبز,برگ,https://profile.example/fa/,Readability,برگ,هانا فرید,1,1
+fa-journal-long-0,fa,journal,long,0,separate,هانا فرید,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,برگ,https://profile.example/fa/,Trafilatura,پژوهشگاه باغهای شهری,,0,0
+fa-journal-long-0,fa,journal,long,0,separate,هانا فرید,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,برگ,https://profile.example/fa/,Readability,برگ,,1,0
+fa-journal-long-0,fa,journal,long,0,inside,هانا فرید,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,برگ,https://profile.example/fa/,Trafilatura,برگ,,1,0
+fa-journal-long-0,fa,journal,long,0,inside,هانا فرید,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,برگ,https://profile.example/fa/,Readability,برگ,,1,0
+fa-journal-long-1,fa,journal,long,1,separate,هانا فرید,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,برگ,https://profile.example/fa/,Trafilatura,پژوهشگاه باغهای شهری,هانا فرید,0,1
+fa-journal-long-1,fa,journal,long,1,separate,هانا فرید,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,برگ,https://profile.example/fa/,Readability,برگ,هانا فرید,1,1
+fa-journal-long-1,fa,journal,long,1,inside,هانا فرید,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,برگ,https://profile.example/fa/,Trafilatura,برگ,هانا فرید,1,1
+fa-journal-long-1,fa,journal,long,1,inside,هانا فرید,پژوهشگاه باغ‌های شهری,پژوهشگاه باغ‌های شهری,برگ,https://profile.example/fa/,Readability,برگ,هانا فرید,1,1
+ar-personal-short-0,ar,personal,short,0,separate,هنا فريد,ندى,هنا فريد,هنا فريد,https://profile.example/ar/,Trafilatura,هنا فريد,,1,0
+ar-personal-short-0,ar,personal,short,0,separate,هنا فريد,ندى,هنا فريد,هنا فريد,https://profile.example/ar/,Readability,هنا فريد,,1,0
+ar-personal-short-0,ar,personal,short,0,inside,هنا فريد,ندى,هنا فريد,هنا فريد,https://profile.example/ar/,Trafilatura,هنا فريد,,1,0
+ar-personal-short-0,ar,personal,short,0,inside,هنا فريد,ندى,هنا فريد,هنا فريد,https://profile.example/ar/,Readability,هنا فريد,,1,0
+ar-personal-short-1,ar,personal,short,1,separate,هنا فريد,ندى,هنا فريد,هنا فريد,https://profile.example/ar/,Trafilatura,هنا فريد,هنا فريد,1,1
+ar-personal-short-1,ar,personal,short,1,separate,هنا فريد,ندى,هنا فريد,هنا فريد,https://profile.example/ar/,Readability,هنا فريد,هنا فريد,1,1
+ar-personal-short-1,ar,personal,short,1,inside,هنا فريد,ندى,هنا فريد,هنا فريد,https://profile.example/ar/,Trafilatura,هنا فريد,هنا فريد,1,1
+ar-personal-short-1,ar,personal,short,1,inside,هنا فريد,ندى,هنا فريد,هنا فريد,https://profile.example/ar/,Readability,هنا فريد,هنا فريد,1,1
+ar-personal-long-0,ar,personal,long,0,separate,هنا فريد,مركز دراسات الحدائق الحضرية,هنا فريد,هنا فريد,https://profile.example/ar/,Trafilatura,مركز دراسات الحدائق الحضرية,,0,0
+ar-personal-long-0,ar,personal,long,0,separate,هنا فريد,مركز دراسات الحدائق الحضرية,هنا فريد,هنا فريد,https://profile.example/ar/,Readability,هنا فريد,,1,0
+ar-personal-long-0,ar,personal,long,0,inside,هنا فريد,مركز دراسات الحدائق الحضرية,هنا فريد,هنا فريد,https://profile.example/ar/,Trafilatura,هنا فريد,,1,0
+ar-personal-long-0,ar,personal,long,0,inside,هنا فريد,مركز دراسات الحدائق الحضرية,هنا فريد,هنا فريد,https://profile.example/ar/,Readability,هنا فريد,,1,0
+ar-personal-long-1,ar,personal,long,1,separate,هنا فريد,مركز دراسات الحدائق الحضرية,هنا فريد,هنا فريد,https://profile.example/ar/,Trafilatura,مركز دراسات الحدائق الحضرية,هنا فريد,0,1
+ar-personal-long-1,ar,personal,long,1,separate,هنا فريد,مركز دراسات الحدائق الحضرية,هنا فريد,هنا فريد,https://profile.example/ar/,Readability,هنا فريد,هنا فريد,1,1
+ar-personal-long-1,ar,personal,long,1,inside,هنا فريد,مركز دراسات الحدائق الحضرية,هنا فريد,هنا فريد,https://profile.example/ar/,Trafilatura,هنا فريد,هنا فريد,1,1
+ar-personal-long-1,ar,personal,long,1,inside,هنا فريد,مركز دراسات الحدائق الحضرية,هنا فريد,هنا فريد,https://profile.example/ar/,Readability,هنا فريد,هنا فريد,1,1
+ar-company-short-0,ar,company,short,0,separate,هنا فريد,ندى,ندى,ندى,https://profile.example/ar/,Trafilatura,ندى,,1,0
+ar-company-short-0,ar,company,short,0,separate,هنا فريد,ندى,ندى,ندى,https://profile.example/ar/,Readability,ندى,,1,0
+ar-company-short-0,ar,company,short,0,inside,هنا فريد,ندى,ندى,ندى,https://profile.example/ar/,Trafilatura,ندى,,1,0
+ar-company-short-0,ar,company,short,0,inside,هنا فريد,ندى,ندى,ندى,https://profile.example/ar/,Readability,ندى,,1,0
+ar-company-short-1,ar,company,short,1,separate,هنا فريد,ندى,ندى,ندى,https://profile.example/ar/,Trafilatura,ندى,هنا فريد,1,1
+ar-company-short-1,ar,company,short,1,separate,هنا فريد,ندى,ندى,ندى,https://profile.example/ar/,Readability,ندى,هنا فريد,1,1
+ar-company-short-1,ar,company,short,1,inside,هنا فريد,ندى,ندى,ندى,https://profile.example/ar/,Trafilatura,ندى,هنا فريد,1,1
+ar-company-short-1,ar,company,short,1,inside,هنا فريد,ندى,ندى,ندى,https://profile.example/ar/,Readability,ندى,هنا فريد,1,1
+ar-company-long-0,ar,company,long,0,separate,هنا فريد,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,https://profile.example/ar/,Trafilatura,مركز دراسات الحدائق الحضرية,,1,0
+ar-company-long-0,ar,company,long,0,separate,هنا فريد,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,https://profile.example/ar/,Readability,مركز دراسات الحدائق الحضرية,,1,0
+ar-company-long-0,ar,company,long,0,inside,هنا فريد,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,https://profile.example/ar/,Trafilatura,مركز دراسات الحدائق الحضرية,,1,0
+ar-company-long-0,ar,company,long,0,inside,هنا فريد,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,https://profile.example/ar/,Readability,مركز دراسات الحدائق الحضرية,,1,0
+ar-company-long-1,ar,company,long,1,separate,هنا فريد,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,https://profile.example/ar/,Trafilatura,مركز دراسات الحدائق الحضرية,هنا فريد,1,1
+ar-company-long-1,ar,company,long,1,separate,هنا فريد,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,https://profile.example/ar/,Readability,مركز دراسات الحدائق الحضرية,هنا فريد,1,1
+ar-company-long-1,ar,company,long,1,inside,هنا فريد,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,https://profile.example/ar/,Trafilatura,مركز دراسات الحدائق الحضرية,هنا فريد,1,1
+ar-company-long-1,ar,company,long,1,inside,هنا فريد,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,https://profile.example/ar/,Readability,مركز دراسات الحدائق الحضرية,هنا فريد,1,1
+ar-journal-short-0,ar,journal,short,0,separate,هنا فريد,ندى,ندى,أوراق,https://profile.example/ar/,Trafilatura,أوراق,,1,0
+ar-journal-short-0,ar,journal,short,0,separate,هنا فريد,ندى,ندى,أوراق,https://profile.example/ar/,Readability,أوراق,,1,0
+ar-journal-short-0,ar,journal,short,0,inside,هنا فريد,ندى,ندى,أوراق,https://profile.example/ar/,Trafilatura,أوراق,,1,0
+ar-journal-short-0,ar,journal,short,0,inside,هنا فريد,ندى,ندى,أوراق,https://profile.example/ar/,Readability,أوراق,,1,0
+ar-journal-short-1,ar,journal,short,1,separate,هنا فريد,ندى,ندى,أوراق,https://profile.example/ar/,Trafilatura,أوراق,هنا فريد,1,1
+ar-journal-short-1,ar,journal,short,1,separate,هنا فريد,ندى,ندى,أوراق,https://profile.example/ar/,Readability,أوراق,هنا فريد,1,1
+ar-journal-short-1,ar,journal,short,1,inside,هنا فريد,ندى,ندى,أوراق,https://profile.example/ar/,Trafilatura,أوراق,هنا فريد,1,1
+ar-journal-short-1,ar,journal,short,1,inside,هنا فريد,ندى,ندى,أوراق,https://profile.example/ar/,Readability,أوراق,هنا فريد,1,1
+ar-journal-long-0,ar,journal,long,0,separate,هنا فريد,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,أوراق,https://profile.example/ar/,Trafilatura,مركز دراسات الحدائق الحضرية,,0,0
+ar-journal-long-0,ar,journal,long,0,separate,هنا فريد,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,أوراق,https://profile.example/ar/,Readability,أوراق,,1,0
+ar-journal-long-0,ar,journal,long,0,inside,هنا فريد,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,أوراق,https://profile.example/ar/,Trafilatura,أوراق,,1,0
+ar-journal-long-0,ar,journal,long,0,inside,هنا فريد,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,أوراق,https://profile.example/ar/,Readability,أوراق,,1,0
+ar-journal-long-1,ar,journal,long,1,separate,هنا فريد,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,أوراق,https://profile.example/ar/,Trafilatura,مركز دراسات الحدائق الحضرية,هنا فريد,0,1
+ar-journal-long-1,ar,journal,long,1,separate,هنا فريد,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,أوراق,https://profile.example/ar/,Readability,أوراق,هنا فريد,1,1
+ar-journal-long-1,ar,journal,long,1,inside,هنا فريد,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,أوراق,https://profile.example/ar/,Trafilatura,أوراق,هنا فريد,1,1
+ar-journal-long-1,ar,journal,long,1,inside,هنا فريد,مركز دراسات الحدائق الحضرية,مركز دراسات الحدائق الحضرية,أوراق,https://profile.example/ar/,Readability,أوراق,هنا فريد,1,1

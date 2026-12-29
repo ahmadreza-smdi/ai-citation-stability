@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Which city gardens need shade?</title>
+<link rel="canonical" href="https://profile.example/en/shade/">
+<link rel="author" href="../">
+<meta property="og:site_name" content="Hana Farid">
+</head><body>
+<h1>Which city gardens need shade?</h1>
+<p>By <a href="../">Hana Farid</a></p>
+<p>Record the hours of direct sun for each plot before choosing a shade cover.</p>
+</body></html>

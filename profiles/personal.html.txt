@@ -1,0 +1,43 @@
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><title>My work on urban gardens</title><link rel="canonical" href="https://profile.example/en/"><meta property="og:site_name" content="Hana Farid"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@id": "https://profile.example/#website",
+      "@type": "WebSite",
+      "url": "https://profile.example/",
+      "name": "Hana Farid",
+      "publisher": {
+        "@id": "https://profile.example/#person"
+      }
+    },
+    {
+      "@id": "https://profile.example/en/#profile",
+      "@type": "ProfilePage",
+      "url": "https://profile.example/en/",
+      "isPartOf": {
+        "@id": "https://profile.example/#website"
+      },
+      "mainEntity": {
+        "@id": "https://profile.example/#person"
+      }
+    },
+    {
+      "@id": "https://profile.example/#employer",
+      "@type": "Organization",
+      "name": "Meadow Observatory"
+    },
+    {
+      "@id": "https://profile.example/#person",
+      "@type": "Person",
+      "name": "Hana Farid",
+      "worksFor": [
+        {
+          "@type": "OrganizationRole",
+          "worksFor": {
+            "@id": "https://profile.example/#employer"
+          }
+        }
+      ]
+    }
+  ]
+}</script></head><body><main><h1>My work on urban gardens</h1><p>Hana Farid · Meadow Observatory</p></main></body></html>

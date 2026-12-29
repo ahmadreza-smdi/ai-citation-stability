@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+type: dataset
+title: "Which name survives web text extraction? A citation metadata test with 72 fictional profiles"
+version: "1.0.0"
+date-released: 2026-12-29
+authors:
+  - family-names: Samadi
+    given-names: Ahmadreza
+    website: "https://a-samadi.com/about.html"
+message: "Cite this dataset for site and author labels from two readers on one fictional profile template."
+url: "https://github.com/ahmadreza-smdi/ai-citation-stability/releases/tag/profile-credit-v1.0.0"

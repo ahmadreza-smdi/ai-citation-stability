@@ -16,6 +16,8 @@ Across 24 business questions asked twice, **11 pairs** contained at least one ad
 
 **Do citation links survive text extraction?** With full addresses, 12 of 12 retained links led to the right section in one reader. The input had 156 destinations. [Check the missing links](sections/README.md) or [compare two text readers offline](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/section-links-v1.0.0/Samadi-Section-Links.html).
 
+**[Why does a citation show the employer instead of the site name?](profiles/README.md)** In 36 pairs of fictional profiles, moving the employer record changed exact site matches in Trafilatura from 22 to 34. Mozilla Readability matched all 36 in both layouts. [Compare the site name and byline offline](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/profile-credit-v1.0.0/Samadi-Citation-Profiles.html).
+
 ## Check a pair of answers
 
 Extract the download and open **compare.html** in a browser. Select **Compare your links** and try the example. To use your own answers, clear the fields and paste one public link per line. If you saved both search logs, you can compare those too. Without them the tool leaves the search comparison unknown.

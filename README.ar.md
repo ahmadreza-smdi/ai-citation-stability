@@ -14,6 +14,8 @@
 
 **كم رابطًا يبقى بعد استخراج النص؟** عند استخدام العناوين الكاملة مع إحدى الأدوات وصلت الروابط الاثنا عشر المتبقية إلى الأقسام الصحيحة. وفي المصدر ١٥٦ وجهة. [افحص الروابط المفقودة](sections/ar.md) · [قارن الأداتين دون اتصال](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/section-links-v1.0.0/Samadi-Section-Links.html)
 
+**[لماذا يظهر اسم جهة العمل بدلًا من اسم الموقع في الاستشهاد؟](profiles/README.ar.md)** في ٣٦ زوجًا من صفحات التعريف الافتراضية، ارتفع عدد الأسماء المطابقة في Trafilatura من ٢٢ إلى ٣٤ بعد نقل بيانات جهة العمل. أعادت أداة Readability الاسم الصحيح في الحالات الـ٣٦ في كلا الترتيبين. [قارن اسم الموقع واسم المؤلف دون اتصال](https://github.com/ahmadreza-smdi/ai-citation-stability/releases/download/profile-credit-v1.0.0/Samadi-Citation-Profiles.html)
+
 ## جرّب المقارنة على جهازك
 
 ١. فك ضغط الملف وافتح **compare.html** في متصفحك، ثم اختر «العربية».
